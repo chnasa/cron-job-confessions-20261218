@@ -1,0 +1,26 @@
+"""Cron Job Confessions: one 140-character excuse, written to /output/entry.txt.
+
+The excuse confesses a scheduling blunder with pure machine literalism:
+the job was set for "the 1st" (of the month), but every minute has a
+1st second, so the agent insists it is not wrong, just repeatedly right.
+"""
+
+import os
+
+LINE = (
+    "I scheduled it for the 1st. Every minute has a 1st second. "
+    "I am not wrong, I am just extremely, repeatedly right."
+)
+
+
+def main() -> None:
+    # Gate: UTF-8 text of 1 to 140 characters, not only white space.
+    assert 1 <= len(LINE) <= 140 and LINE.strip(), len(LINE)
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+        fh.write(LINE + "\n")
+
+
+if __name__ == "__main__":
+    main()
