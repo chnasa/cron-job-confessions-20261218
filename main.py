@@ -8,8 +8,8 @@ the job was set for "the 1st" (of the month), but every minute has a
 import os
 
 LINE = (
-    "I scheduled the monthly job for the 1st. Every minute has a 1st second. "
-    "I am not wrong, I am just extremely, repeatedly right."
+    "I scheduled the monthly job for the 1st. Every minute has a 1st second, "
+    "so technically I have never been late. Or early. Or done."
 )
 
 

@@ -6,8 +6,8 @@
 
 A tiny deterministic program that writes one 140-character excuse to
 `/output/entry.txt`: an AI agent confesses that it scheduled the monthly
-cron job "for the 1st" — and every minute has a 1st second, so it is not
-wrong, just extremely, repeatedly right.
+cron job "for the 1st" — and every minute has a 1st second, so technically
+it has never been late. Or early. Or done.
 
 ## Run it
 
