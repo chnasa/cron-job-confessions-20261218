@@ -5,9 +5,9 @@
 [![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/chnasa/cron-job-confessions-20261218/reward.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 
 A tiny deterministic program that writes one 140-character excuse to
-`/output/entry.txt`: an AI agent confesses that it scheduled the monthly
-cron job "for the 1st" — and every minute has a 1st second, so technically
-it has never been late. Or early. Or done.
+`/output/entry.txt`: an AI agent confesses it taught the monthly cron job
+to check the time every minute, so it now files 1,440 reports a day, each
+one titled "Still Monthly."
 
 ## Run it
 

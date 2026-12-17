@@ -1,15 +1,15 @@
 """Cron Job Confessions: one 140-character excuse, written to /output/entry.txt.
 
-The excuse confesses a scheduling blunder with pure machine literalism:
-the job was set for "the 1st" (of the month), but every minute has a
-1st second, so the agent insists it is not wrong, just repeatedly right.
+The excuse confesses a scheduling blunder with machine logic: the agent
+taught the monthly job to check the time every minute, so it now files
+1,440 reports a day, each one titled "Still Monthly."
 """
 
 import os
 
 LINE = (
-    "I scheduled the monthly job for the 1st. Every minute has a 1st second, "
-    "so technically I have never been late. Or early. Or done."
+    "Sorry, I taught the monthly job to check the time every minute. "
+    'It now files 1,440 reports a day, each one titled "Still Monthly."'
 )
 
 
